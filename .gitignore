@@ -14,3 +14,13 @@ dist/
 # Local assistant notes and tooling
 .claude/
 .superpowers/
+
+# local notes and design work
+design/
+
+# never commit keys or local data
+.env*
+*.key
+*.pem
+*.p12
+*.db

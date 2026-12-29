@@ -63,7 +63,7 @@ class ReleaseSmokeTest {
 
     @Test
     fun settingsScreenOpens() {
-        val gear = device.wait(Until.findObject(By.desc("ekQuickFind settings")), 3_000)
+        val gear = device.wait(Until.findObject(By.desc("Ekscout settings")), 3_000)
         assertNotNull("no settings button", gear)
         gear.click()
         assertNotNull("settings didn't open", device.wait(Until.findObject(By.text("Search sources")), 3_000))

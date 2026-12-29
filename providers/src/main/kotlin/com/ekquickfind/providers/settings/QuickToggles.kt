@@ -35,7 +35,7 @@ enum class QuickToggle(
     Flashlight("Flashlight", listOf("flashlight", "torch", "flash light", "lamp"), null),
 }
 
-/** How ekQuickFind may change a toggle. */
+/** How Ekscout may change a toggle. */
 enum class ToggleControl {
     /** Change it in place. */
     Direct,

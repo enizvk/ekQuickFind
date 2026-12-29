@@ -22,7 +22,7 @@ object UpdateNotifier {
         confirm: Intent,
     ) = post(
         context,
-        "ekQuickFind update ready",
+        "Ekscout update ready",
         "Tap to install",
         PendingIntent.getActivity(context, 1, confirm, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT),
     )
@@ -32,7 +32,7 @@ object UpdateNotifier {
         release: Release,
     ) = post(
         context,
-        "ekQuickFind ${release.versionName} is available",
+        "Ekscout ${release.versionName} is available",
         "Open settings to install",
         PendingIntent.getActivity(
             context,

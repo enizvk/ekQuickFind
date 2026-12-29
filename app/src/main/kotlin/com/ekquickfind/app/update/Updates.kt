@@ -76,7 +76,7 @@ class Updates(
     suspend fun install(release: Release) =
         busy.withLock {
             if (!installer.canInstall()) {
-                _state.value = UpdateState.Failed("Allow ekQuickFind to install updates first", release)
+                _state.value = UpdateState.Failed("Allow Ekscout to install updates first", release)
                 return@withLock
             }
             try {

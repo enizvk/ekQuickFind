@@ -11,7 +11,7 @@ import android.speech.SpeechRecognizer
 import com.ekquickfind.app.search.SearchActivity
 
 /**
- * Lets ekQuickFind be the device's digital assistant: the assistant gesture (side-key long press or
+ * Lets Ekscout be the device's digital assistant: the assistant gesture (side-key long press or
  * corner swipe) then opens the search surface over whatever is on screen.
  */
 class EkVoiceInteractionService : VoiceInteractionService()
@@ -39,7 +39,7 @@ private class EkSession(
     }
 }
 
-/** The platform requires an assistant to name a recogniser; ekQuickFind doesn't do speech, so it says so. */
+/** The platform requires an assistant to name a recogniser; Ekscout doesn't do speech, so it says so. */
 class EkRecognitionService : RecognitionService() {
     override fun onStartListening(
         recognizerIntent: Intent?,

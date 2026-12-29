@@ -6,7 +6,7 @@ The `direct` flavor updates itself from GitHub Releases. The `store` flavor neve
 
 1. Once a day, on Wi-Fi with enough battery, the app downloads `update.json` from the latest release of the repository set in `gradle.properties` (`ekquickfind.githubRepo`), at `https://github.com/<owner>/<repo>/releases/latest/download/update.json`. `ekquickfind.updateFeedUrl` can point elsewhere, or be `off`.
 2. If its `versionCode` is higher than the installed one, it downloads the APK named in the feed and checks its SHA-256.
-3. It installs the APK with Android's package installer. The first time, Android asks to allow ekQuickFind to install apps. After that, updates usually install without a prompt; when Android does want a confirmation, a notification (or the dialog, if the app is open) asks for one tap.
+3. It installs the APK with Android's package installer. The first time, Android asks to allow Ekscout to install apps. After that, updates usually install without a prompt; when Android does want a confirmation, a notification (or the dialog, if the app is open) asks for one tap.
 
 Android only accepts the update if it's signed with the same key as the installed app, so a tampered APK can't be installed even if the feed were changed.
 
@@ -47,4 +47,4 @@ The key in `~/.ekquickfind/release.jks` and the passwords in `keystore.propertie
 adb reverse tcp:8765 tcp:8765
 ```
 
-Then open ekQuickFind settings, *Updates > Check now*. Debug builds allow plain `http` to `localhost` only; release builds require https.
+Then open Ekscout settings, *Updates > Check now*. Debug builds allow plain `http` to `localhost` only; release builds require https.

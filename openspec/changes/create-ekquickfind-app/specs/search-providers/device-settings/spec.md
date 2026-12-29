@@ -43,12 +43,12 @@ Results for single on/off settings SHALL show a switch reflecting the current st
 - **THEN** the flashlight turns on, the switch shows on, and the search surface stays open
 
 #### Scenario: Access needed first
-- **WHEN** the user taps the Do Not Disturb switch and ekQuickFind has no Do Not Disturb access yet
+- **WHEN** the user taps the Do Not Disturb switch and Ekscout has no Do Not Disturb access yet
 - **THEN** the system page for granting that access opens; after granting, the next tap changes Do Not Disturb in place
 
 #### Scenario: Bluetooth through the system dialog
 - **WHEN** Bluetooth is off and the user taps its switch
-- **THEN** a system "ekQuickFind wants to turn on Bluetooth" dialog appears over search; after Allow, Bluetooth turns on and the switch shows on without leaving search
+- **THEN** a system "Ekscout wants to turn on Bluetooth" dialog appears over search; after Allow, Bluetooth turns on and the switch shows on without leaving search
 
 #### Scenario: System refuses the dialog
 - **WHEN** the device doesn't let apps ask to turn Bluetooth off

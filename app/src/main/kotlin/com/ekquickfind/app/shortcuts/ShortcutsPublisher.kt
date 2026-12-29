@@ -14,7 +14,7 @@ import com.ekquickfind.app.search.SearchActivity
 import com.ekquickfind.core.search.ResultIcon
 import com.ekquickfind.core.search.SearchResult
 
-/** Mirrors pinned results into launcher shortcuts (long-press the ekQuickFind icon). */
+/** Mirrors pinned results into launcher shortcuts (long-press the Ekscout icon). */
 class ShortcutsPublisher(
     private val context: Context,
 ) {

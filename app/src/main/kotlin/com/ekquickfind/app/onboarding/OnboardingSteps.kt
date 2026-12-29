@@ -24,7 +24,7 @@ sealed interface OnboardingStep {
         val permissions: List<String>,
     ) : OnboardingStep
 
-    /** "Display over other apps" only exists as a system page; it opens right at ekQuickFind's switch. */
+    /** "Display over other apps" only exists as a system page; it opens right at Ekscout's switch. */
     data object OpenOverlaySettings : OnboardingStep
 
     data object Done : OnboardingStep

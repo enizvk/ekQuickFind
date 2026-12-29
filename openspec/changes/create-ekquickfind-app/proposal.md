@@ -2,7 +2,7 @@
 
 ## Why
 
-Samsung Finder (the search bar built into One UI's app drawer) is the fastest way to reach anything on a Galaxy phone, but it is Samsung-only, visually dated, and often lags on first keystroke. Pixel and other Android 17 devices have no equivalent of iOS Spotlight. ekQuickFind brings a single, instant, privacy-respecting search surface for apps, contacts, settings, files, quick answers and the web to any Android 17+ device, with a smoother Material 3 Expressive UI than Samsung ships.
+Samsung Finder (the search bar built into One UI's app drawer) is the fastest way to reach anything on a Galaxy phone, but it is Samsung-only, visually dated, and often lags on first keystroke. Pixel and other Android 17 devices have no equivalent of iOS Spotlight. Ekscout brings a single, instant, privacy-respecting search surface for apps, contacts, settings, files, quick answers and the web to any Android 17+ device, with a smoother Material 3 Expressive UI than Samsung ships.
 
 ## What Changes
 

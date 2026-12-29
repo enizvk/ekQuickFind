@@ -41,7 +41,7 @@ current_code=$(grep '^ekquickfind.versionCode=' gradle.properties | cut -d= -f2)
 CODE="${CODE:-$((current_code + 1))}"
 [[ "$CODE" =~ ^[0-9]+$ ]] || fail "--code must be a number"
 TAG="v$VERSION"
-NOTES="${NOTES:-ekQuickFind $VERSION}"
+NOTES="${NOTES:-Ekscout $VERSION}"
 OUT="dist/$TAG"
 
 if ! $DRY; then
@@ -55,7 +55,7 @@ fi
 java_bin="${JAVA_HOME:+$JAVA_HOME/bin/}java"
 "$java_bin" -version 2>&1 | grep -q 'version "21' || fail "JDK 21 is needed; point JAVA_HOME at it"
 
-echo "Building ekQuickFind $VERSION (build $CODE)..."
+echo "Building Ekscout $VERSION (build $CODE)..."
 ./gradlew :app:updateFeedDirectRelease \
   -Pekquickfind.versionCode="$CODE" \
   -Pekquickfind.versionName="$VERSION" \
@@ -63,7 +63,7 @@ echo "Building ekQuickFind $VERSION (build $CODE)..."
   --console=plain -q
 
 mkdir -p "$OUT"
-APK="ekQuickFind-$CODE.apk"
+APK="Ekscout-$CODE.apk"
 cp "app/build/outputs/update/directRelease/$APK" app/build/outputs/update/directRelease/update.json "$OUT/"
 
 sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$(sed -n 's/^sdk.dir=//p' local.properties 2>/dev/null)}}"
@@ -87,7 +87,7 @@ fi
 draft_flag=()
 $DRAFT && draft_flag=(--draft)
 gh release create "$TAG" "$OUT/$APK" "$OUT/update.json" \
-  --repo "$REPO" --title "ekQuickFind $VERSION" --notes "$NOTES" ${draft_flag[@]+"${draft_flag[@]}"}
+  --repo "$REPO" --title "Ekscout $VERSION" --notes "$NOTES" ${draft_flag[@]+"${draft_flag[@]}"}
 
 # Only now does this become the current version, so the next release counts up from it.
 sed -e "s/^ekquickfind.versionCode=.*/ekquickfind.versionCode=$CODE/" \

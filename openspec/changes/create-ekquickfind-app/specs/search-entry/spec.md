@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Defines every way a user opens and closes ekQuickFind and how the search surface behaves as an overlay on Android 17+ devices.
+Defines every way a user opens and closes Ekscout and how the search surface behaves as an overlay on Android 17+ devices.
 
 ## ADDED Requirements
 
@@ -10,11 +10,11 @@ Defines every way a user opens and closes ekQuickFind and how the search surface
 The system SHALL open the search surface with the keyboard shown and the query field focused when the user taps the app icon.
 
 #### Scenario: Cold launch from icon
-- **WHEN** the user taps the ekQuickFind launcher icon on a device where the app is not running
+- **WHEN** the user taps the Ekscout launcher icon on a device where the app is not running
 - **THEN** the search surface is visible and accepting input within 400 ms on a mid-range Android 17 device, with the software keyboard open
 
 #### Scenario: Warm launch keeps nothing stale
-- **WHEN** the user reopens ekQuickFind after dismissing it
+- **WHEN** the user reopens Ekscout after dismissing it
 - **THEN** the query field is empty and the zero-query state is shown
 
 ### Requirement: Search opens from a home-screen widget
@@ -32,7 +32,7 @@ The system SHALL provide a resizable home-screen search-bar widget that opens th
 The system SHALL offer a Quick Settings tile that opens the search surface over the current app.
 
 #### Scenario: Tile tap over another app
-- **WHEN** the user expands Quick Settings while in any app and taps the ekQuickFind tile
+- **WHEN** the user expands Quick Settings while in any app and taps the Ekscout tile
 - **THEN** the shade collapses and the search surface opens with the keyboard shown
 
 #### Scenario: Tile tap on locked device
@@ -43,11 +43,11 @@ The system SHALL offer a Quick Settings tile that opens the search surface over 
 The system SHALL be selectable as the device's default digital assistant so the assistant gesture (power-button long press or corner swipe) opens the search surface.
 
 #### Scenario: Assistant gesture
-- **WHEN** ekQuickFind is the default assistant and the user performs the assistant gesture
+- **WHEN** Ekscout is the default assistant and the user performs the assistant gesture
 - **THEN** the search surface opens over the current screen with the keyboard shown
 
 #### Scenario: Not the default assistant
-- **WHEN** ekQuickFind is not the default assistant
+- **WHEN** Ekscout is not the default assistant
 - **THEN** the in-app settings show a one-tap action that opens the system screen for choosing the default assistant
 
 ### Requirement: Search handles system search intents
@@ -87,11 +87,11 @@ Every visible change on the search surface (opening, closing, results arriving o
 - **THEN** it fades in instead of popping
 
 ### Requirement: Launcher shortcuts
-Long-pressing the ekQuickFind icon SHALL offer static shortcuts for a new search and for ekQuickFind settings, plus dynamic shortcuts for up to three pinned results that open the pinned item directly. Dynamic shortcuts SHALL follow pins as they are added and removed.
+Long-pressing the Ekscout icon SHALL offer static shortcuts for a new search and for Ekscout settings, plus dynamic shortcuts for up to three pinned results that open the pinned item directly. Dynamic shortcuts SHALL follow pins as they are added and removed.
 
 #### Scenario: Settings shortcut
-- **WHEN** the user long-presses the ekQuickFind icon and taps "Settings"
-- **THEN** ekQuickFind opens on its settings screen
+- **WHEN** the user long-presses the Ekscout icon and taps "Settings"
+- **THEN** Ekscout opens on its settings screen
 
 #### Scenario: Pinned result shortcut
 - **WHEN** the user has pinned Calculator and taps its shortcut from the icon's long-press menu

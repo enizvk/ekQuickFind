@@ -206,7 +206,7 @@ abstract class UpdateFeedTask : DefaultTask() {
                 deleteRecursively()
                 mkdirs()
             }
-        val name = "ekQuickFind-${versionCode.get()}.apk"
+        val name = "Ekscout-${versionCode.get()}.apk"
         val copy = apk.copyTo(File(out, name), overwrite = true)
         val sha =
             MessageDigest

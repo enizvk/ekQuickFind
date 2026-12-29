@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Keeps the direct-download version of ekQuickFind up to date without an app store, while the store version is updated only by the store that ships it.
+Keeps the direct-download version of Ekscout up to date without an app store, while the store version is updated only by the store that ships it.
 
 ## ADDED Requirements
 
@@ -33,7 +33,7 @@ The direct version SHALL download the APK, delete it if its SHA-256 doesn't matc
 
 #### Scenario: Confirmation needed in the background
 - **WHEN** a background update needs the user's confirmation and notifications are allowed
-- **THEN** a notification "ekQuickFind update ready" opens the install confirmation
+- **THEN** a notification "Ekscout update ready" opens the install confirmation
 
 ### Requirement: Automatic updates are optional
 The direct version SHALL check once a day on an unmetered network with enough battery when "Update automatically" is on (default), and SHALL show in settings whether it may install apps and post notifications, with buttons to allow both.

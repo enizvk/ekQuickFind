@@ -112,7 +112,7 @@ private fun Context.openOverlaySettings() =
     startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.fromParts("package", packageName, null)))
 
 /**
- * First start: what ekQuickFind can reach and one "Allow all" that asks for it in a row, so nobody has to find
+ * First start: what Ekscout can reach and one "Allow all" that asks for it in a row, so nobody has to find
  * these in system settings. Skipping is fine; everything stays in Settings.
  */
 @Composable
@@ -174,7 +174,7 @@ fun OnboardingScreen(
             ) {
                 Icon(Icons.Outlined.Search, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer)
             }
-            Text("Welcome to ekQuickFind", style = MaterialTheme.typography.headlineMedium)
+            Text("Welcome to Ekscout", style = MaterialTheme.typography.headlineMedium)
             Text(
                 "Allow access once and search reaches everything right away. It all stays on your phone, " +
                     "and you can change any of it later in Settings.",

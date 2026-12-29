@@ -151,5 +151,3 @@ If Ekscout is useful to you, you can [sponsor its development](https://github.co
 [GPL-3.0](LICENSE). You can use, change and share it. If you distribute a changed version, publish its source under the same license.
 
 Photo tags and offline translation use [Google ML Kit](https://developers.google.com/ml-kit) (image labelling, translation and language identification, plus the Google support libraries they bring with them). It runs on the phone, but Google distributes it under its own [terms](https://developers.google.com/ml-kit/terms) rather than an open-source license. Ekscout's other libraries are open source. The result fonts Lora, JetBrains Mono, Roboto Condensed and Nunito are bundled under the [SIL Open Font License 1.1](app/src/main/assets/licenses/fonts). Weather data is by [Open-Meteo.com](https://open-meteo.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Translations by Google Translate.
-
-Copyright (c) 2026 Eniz Karadzha.

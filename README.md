@@ -26,9 +26,19 @@ All features are on the [website](https://soft.eniz.eu/ekscout/). See [SECURITY.
 
 ## Install
 
-Needs Android 13 or newer on an arm64 phone. Download the APK from [Releases](https://github.com/enizvk/ekScout/releases/latest).
+Needs Android 13 or newer on an arm64 phone.
 
-Android asks you to allow "Install unknown apps" for your browser, and later for ekScout so it can update itself. Updates are checked by SHA-256 and signing key. On Samsung phones, turn off **Auto Blocker** while you install.
+ekScout comes from GitHub, not the Play Store, so Android asks you to allow it.
+
+1. Download the APK from [Releases](https://github.com/enizvk/ekScout/releases/latest). If the browser warns you, tap **Download anyway**.
+2. Tap the file. When Android blocks it, tap **Settings** and switch on **Allow from this source**.
+3. Go back and tap **Install**.
+4. If Play Protect asks, choose **Scan app**. If it then offers it, tap **More details > Install anyway**.
+5. On first start, allow only the access for things you want to search.
+
+On Samsung phones, turn off **Auto Blocker** while you install. ekScout asks to install unknown apps again so it can update itself. Updates are checked by SHA-256 and signing key.
+
+[Step-by-step help](https://soft.eniz.eu/install/#ekscout-android)
 
 ## Development
 

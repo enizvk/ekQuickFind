@@ -50,7 +50,7 @@ data class CopyAction(
     override val glyph: Glyph? = null
 
     override suspend fun perform(host: ActionHost): ActionOutcome {
-        host.copyToClipboard(label = "ekQuickFind", text = value)
+        host.copyToClipboard(label = "Ekscout", text = value)
         return ActionOutcome.Stay
     }
 }

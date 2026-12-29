@@ -10,7 +10,7 @@ import java.io.File
 class UpdateInstaller(
     private val context: Context,
 ) {
-    /** The owner has to allow "Install unknown apps" for ekQuickFind once. */
+    /** The owner has to allow "Install unknown apps" for Ekscout once. */
     fun canInstall(): Boolean = context.packageManager.canRequestPackageInstalls()
 
     /** Blocking; the result arrives later in [UpdateStatusReceiver]. */

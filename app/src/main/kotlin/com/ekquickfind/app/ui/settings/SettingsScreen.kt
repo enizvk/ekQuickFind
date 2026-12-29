@@ -1542,9 +1542,9 @@ private fun PrivacySection(
     SettingsGroup("Privacy", Icons.Outlined.Shield) {
         val network =
             when {
-                WEB in prefs.disabledProviders -> "Web search is off, so ekQuickFind makes no network requests."
+                WEB in prefs.disabledProviders -> "Web search is off, so Ekscout makes no network requests."
                 prefs.webSuggestions -> "The only network use is web suggestions from ${prefs.searchEngine.label()}, which are on."
-                else -> "Web suggestions are off, so ekQuickFind makes no network requests."
+                else -> "Web suggestions are off, so Ekscout makes no network requests."
             }
         val updateHost = BuildConfig.UPDATE_FEED_URL.toUri().host
         val updatesNote = updateHost?.let { " With automatic updates on, it also checks $it once a day." }.orEmpty()
@@ -1616,7 +1616,7 @@ private fun ResetSection(onReset: () -> Unit) {
     SettingsGroup("Reset", Icons.Outlined.RestartAlt) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(
-                "Puts every setting back to how it was when you installed ekQuickFind. History, pins and hidden results stay.",
+                "Puts every setting back to how it was when you installed Ekscout. History, pins and hidden results stay.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

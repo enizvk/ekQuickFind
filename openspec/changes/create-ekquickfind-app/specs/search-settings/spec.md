@@ -18,13 +18,13 @@ Settings SHALL offer a "Web search" switch. When off, no web suggestions are fet
 
 #### Scenario: Web search off
 - **WHEN** the user turns off Web search and types "zzqxv"
-- **THEN** no Web section and no "Search the web" row appear, and ekQuickFind makes no network requests
+- **THEN** no Web section and no "Search the web" row appear, and Ekscout makes no network requests
 
 ### Requirement: Permission status is visible per provider
 The settings screen SHALL show, for each provider that needs a permission, whether it is granted and offer a way to grant or revoke it.
 
 #### Scenario: Permission revoked externally
-- **WHEN** the user revokes contacts access in system settings and returns to ekQuickFind
+- **WHEN** the user revokes contacts access in system settings and returns to Ekscout
 - **THEN** the Contacts provider shows "Permission needed" and search no longer queries contacts
 
 ### Requirement: Accent colour is selectable
@@ -42,11 +42,11 @@ The app SHALL use the system light/dark setting and dynamic colours by default a
 - **THEN** the search surface, widget and settings all render dark
 
 ### Requirement: Entry points are configurable from settings
-Settings SHALL provide shortcuts to add the widget, add the Quick Settings tile and set ekQuickFind as default assistant, each showing whether it is already set up.
+Settings SHALL provide shortcuts to add the widget, add the Quick Settings tile and set Ekscout as default assistant, each showing whether it is already set up.
 
 #### Scenario: Floating button
 - **WHEN** the user turns on "Show floating button" and allows "Display over other apps"
-- **THEN** a round button appears on the right edge of the screen over every app; tapping it opens search, dragging moves it and letting go snaps it to the nearer edge; its size (36–80 dp) and opacity (10–100%) follow the sliders live, it hides while ekQuickFind is open (except on its own settings page), and it comes back after a restart
+- **THEN** a round button appears on the right edge of the screen over every app; tapping it opens search, dragging moves it and letting go snaps it to the nearer edge; its size (36–80 dp) and opacity (10–100%) follow the sliders live, it hides while Ekscout is open (except on its own settings page), and it comes back after a restart
 
 #### Scenario: Add widget prompt
 - **WHEN** the user taps "Add to home screen" on a launcher that supports pinning
@@ -273,7 +273,7 @@ A "Before you type" panel on Search sources SHALL offer three switches, all on b
 - **THEN** the newest clip shows first, swiping shows the other two, and three dots below mark which one is shown
 
 ### Requirement: First-start welcome
-On the first start the app SHALL show a welcome screen before search, listing what it can reach (contacts, calendar, photos/videos/music, nearby devices for Bluetooth switching, and the floating button), each with its status and its own Allow. "Allow all" SHALL ask for the missing runtime permissions in one request (Android shows the dialogs one after another), then, if the floating button is on and "Display over other apps" isn't allowed, open that system page right at ekQuickFind's switch, once. The floating button SHALL appear as soon as the permission is given. Notifications aren't asked for: they're only the app's own status. "Not now" or "Start searching" finishes the welcome for good; Reset all settings doesn't bring it back.
+On the first start the app SHALL show a welcome screen before search, listing what it can reach (contacts, calendar, photos/videos/music, nearby devices for Bluetooth switching, and the floating button), each with its status and its own Allow. "Allow all" SHALL ask for the missing runtime permissions in one request (Android shows the dialogs one after another), then, if the floating button is on and "Display over other apps" isn't allowed, open that system page right at Ekscout's switch, once. The floating button SHALL appear as soon as the permission is given. Notifications aren't asked for: they're only the app's own status. "Not now" or "Start searching" finishes the welcome for good; Reset all settings doesn't bring it back.
 
 #### Scenario: Allow all
 - **WHEN** a new user taps "Allow all" and accepts each dialog and the overlay switch

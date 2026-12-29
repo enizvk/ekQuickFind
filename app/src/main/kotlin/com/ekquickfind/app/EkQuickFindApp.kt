@@ -59,7 +59,7 @@ class EkQuickFindApp : Application() {
                 .distinctUntilChanged()
                 .collect { SearchWidget().updateAll(this@EkQuickFindApp) }
         }
-        // Pinned results double as launcher shortcuts (long-press the ekQuickFind icon).
+        // Pinned results double as launcher shortcuts (long-press the Ekscout icon).
         ShortcutSync(zeroQuery, ShortcutsPublisher(this)).start(scope)
         // Generated widget-picker previews are Android 15+; older pickers show the default preview.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {

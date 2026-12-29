@@ -107,7 +107,7 @@
         <receiver
             android:name=".widget.SearchWidgetReceiver"
             android:exported="true"
-            android:label="ekQuickFind search bar">
+            android:label="Ekscout search bar">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

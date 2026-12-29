@@ -157,7 +157,7 @@ internal fun QueryField(
                         IconButton(onClick = { onQueryChange("") }) { Icon(Icons.Outlined.Close, contentDescription = "Clear") }
                     onOpenSettings != null ->
                         IconButton(onClick = onOpenSettings, modifier = Modifier.testTag("open-settings")) {
-                            Icon(Icons.Outlined.Settings, contentDescription = "ekQuickFind settings")
+                            Icon(Icons.Outlined.Settings, contentDescription = "Ekscout settings")
                         }
                 }
             }

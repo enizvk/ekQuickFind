@@ -30,7 +30,7 @@ import com.ekquickfind.app.R
 import com.ekquickfind.app.tile.SearchTileService
 import com.ekquickfind.app.widget.SearchWidgetReceiver
 
-/** Ways to open ekQuickFind besides its icon, each with whether it's already set up. */
+/** Ways to open Ekscout besides its icon, each with whether it's already set up. */
 @Composable
 fun EntryPointsSection(tileAdded: Boolean) {
     val context = LocalContext.current
@@ -56,7 +56,7 @@ fun EntryPointsSection(tileAdded: Boolean) {
         SettingsDivider()
         EntryRow(
             title = "Digital assistant",
-            status = if (isAssistant) "ekQuickFind opens with the assistant gesture" else "Not the default assistant",
+            status = if (isAssistant) "Ekscout opens with the assistant gesture" else "Not the default assistant",
             action = "Choose assistant",
             key = "assistant",
         ) { context.startActivity(Intent(Settings.ACTION_VOICE_INPUT_SETTINGS)) }

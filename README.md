@@ -2,7 +2,7 @@
 
 <img src="docs/icon.png" width="96" alt="">
 
-# ekQuickFind
+# Ekscout
 
 **Find anything on your phone in a keystroke, in one private search bar.**
 
@@ -74,7 +74,7 @@ Android · free and open source
 - Quick looks (Minimal, Balanced, Showcase) to start from
 - "More options" keeps the rare stuff out of the way, and an ⓘ explains the trickier options
 - A dot marks panels you've changed, each with its own Reset, plus Reset all settings in one tap (your history, pins and hidden results stay)
-- A friendly first start: allow everything ekQuickFind can search in one go, no digging through system settings
+- A friendly first start: allow everything Ekscout can search in one go, no digging through system settings
 
 **Open it from anywhere**
 - A floating button over every app: drag it anywhere and it settles on the nearest edge; size and transparency are adjustable
@@ -93,7 +93,7 @@ Android · free and open source
 - **Translate into your language:** pick it in *Settings > Web and AI > Translation*, then type `tr` and the text.
 - **Copied an address?** Open search and tap the Clipboard chip to open it or search it.
 - **In the car:** open the same music or maps app a couple of times with the car connected, and it's suggested every time you're back in the car.
-- **Samsung:** set the side button double press to open ekQuickFind (*Settings > Advanced features > Side button*).
+- **Samsung:** set the side button double press to open Ekscout (*Settings > Advanced features > Side button*).
 
 ## Privacy
 
@@ -116,10 +116,10 @@ Download the latest APK from [Releases](https://github.com/enizvk/ekQuickFind/re
 
 ### Why allow "Install unknown apps"?
 
-Android only installs apps from the Play Store unless you allow another source. ekQuickFind comes straight from this page, so Android asks twice:
+Android only installs apps from the Play Store unless you allow another source. Ekscout comes straight from this page, so Android asks twice:
 
-1. **Your browser or file manager**, to open the APK you downloaded. You can switch it off again once ekQuickFind is installed.
-2. **ekQuickFind itself**, to install its own updates. It only downloads them from this repository's releases and checks each file's SHA-256 before installing. Android also refuses any update that isn't signed with the same key as the installed app.
+1. **Your browser or file manager**, to open the APK you downloaded. You can switch it off again once Ekscout is installed.
+2. **Ekscout itself**, to install its own updates. It only downloads them from this repository's releases and checks each file's SHA-256 before installing. Android also refuses any update that isn't signed with the same key as the installed app.
 
 On Samsung phones, turn off **Auto Blocker** (Settings > Security and privacy > Auto Blocker) while you install, or it blocks the APK.
 
@@ -144,12 +144,12 @@ It builds, signs and publishes a GitHub release. See [docs/updates.md](docs/upda
 
 ## Support
 
-If ekQuickFind is useful to you, you can [sponsor its development](https://github.com/sponsors/enizvk).
+If Ekscout is useful to you, you can [sponsor its development](https://github.com/sponsors/enizvk).
 
 ## License
 
 [GPL-3.0](LICENSE). You can use, change and share it. If you distribute a changed version, publish its source under the same license.
 
-Photo tags and offline translation use [Google ML Kit](https://developers.google.com/ml-kit) (image labelling, translation and language identification, plus the Google support libraries they bring with them). It runs on the phone, but Google distributes it under its own [terms](https://developers.google.com/ml-kit/terms) rather than an open-source license. ekQuickFind's other libraries are open source. The result fonts Lora, JetBrains Mono, Roboto Condensed and Nunito are bundled under the [SIL Open Font License 1.1](app/src/main/assets/licenses/fonts). Weather data is by [Open-Meteo.com](https://open-meteo.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Translations by Google Translate.
+Photo tags and offline translation use [Google ML Kit](https://developers.google.com/ml-kit) (image labelling, translation and language identification, plus the Google support libraries they bring with them). It runs on the phone, but Google distributes it under its own [terms](https://developers.google.com/ml-kit/terms) rather than an open-source license. Ekscout's other libraries are open source. The result fonts Lora, JetBrains Mono, Roboto Condensed and Nunito are bundled under the [SIL Open Font License 1.1](app/src/main/assets/licenses/fonts). Weather data is by [Open-Meteo.com](https://open-meteo.com), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Translations by Google Translate.
 
 Copyright (c) 2026 Eniz Karadzha.

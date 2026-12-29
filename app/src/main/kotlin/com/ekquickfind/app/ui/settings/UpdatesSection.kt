@@ -59,7 +59,7 @@ fun UpdatesSection(vm: UpdatesViewModel = hiltViewModel()) {
             "auto-update",
         )
         if (!canInstall) {
-            ActionLine("Allow ekQuickFind to install its updates", "Allow", "allow-install") {
+            ActionLine("Allow Ekscout to install its updates", "Allow", "allow-install") {
                 context.startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${context.packageName}")))
             }
         }

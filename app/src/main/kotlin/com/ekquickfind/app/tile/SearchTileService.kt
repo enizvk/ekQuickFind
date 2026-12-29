@@ -26,7 +26,7 @@ class SearchTileService : TileService() {
         qsTile?.apply {
             state = Tile.STATE_INACTIVE
             label = "Search"
-            subtitle = "ekQuickFind"
+            subtitle = "Ekscout"
             updateTile()
         }
     }

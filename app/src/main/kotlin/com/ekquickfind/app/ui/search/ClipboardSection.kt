@@ -174,7 +174,7 @@ private fun ClipCard(
                 AssistChip(onClick = { onSearch(text) }, label = { Text("Search") }, modifier = Modifier.testTag("clipboard-search"))
                 // Puts this clip back on the clipboard, handy for an older one; Android shows its own "Copied" note.
                 AssistChip(onClick = {
-                    context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("ekQuickFind", text))
+                    context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("Ekscout", text))
                 }, label = { Text("Copy") }, modifier = Modifier.testTag("clipboard-copy"))
                 when (ClipKind.of(text)) {
                     ClipKind.Link ->

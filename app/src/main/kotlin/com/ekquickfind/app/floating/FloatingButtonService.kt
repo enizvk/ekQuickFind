@@ -41,7 +41,7 @@ import kotlinx.coroutines.launch
 import javax.inject.Inject
 import kotlin.math.roundToInt
 
-/** Set while one of ekQuickFind's own screens is showing, so the button gets out of the way. */
+/** Set while one of Ekscout's own screens is showing, so the button gets out of the way. */
 object FloatingButtonState {
     val appVisible = MutableStateFlow(false)
 
@@ -142,7 +142,7 @@ class FloatingButtonService : Service() {
                         setColor(BUTTON_GRAY)
                     }
                 elevation = px(6).toFloat()
-                contentDescription = "Open ekQuickFind"
+                contentDescription = "Open Ekscout"
                 addView(
                     ImageView(context).apply { setImageResource(R.drawable.ic_tile_search) },
                     FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT),
@@ -265,7 +265,7 @@ class FloatingButtonService : Service() {
             .Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_tile_search)
             .setContentTitle("Floating button is on")
-            .setContentText("Tap to change it in ekQuickFind settings")
+            .setContentText("Tap to change it in Ekscout settings")
             .setContentIntent(settings)
             .setOngoing(true)
             .build()

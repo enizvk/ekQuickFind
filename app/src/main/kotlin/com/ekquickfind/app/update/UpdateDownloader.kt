@@ -24,7 +24,7 @@ class UpdateDownloader(
             dir.mkdirs()
             // Only one update is ever kept around.
             dir.listFiles()?.forEach { it.delete() }
-            val part = File(dir, "ekQuickFind-${release.versionCode}.apk.part")
+            val part = File(dir, "Ekscout-${release.versionCode}.apk.part")
             try {
                 val digest = MessageDigest.getInstance("SHA-256")
                 http.newCall(Request.Builder().url(release.apkUrl).build()).execute().use { response ->
@@ -48,7 +48,7 @@ class UpdateDownloader(
                 }
                 val actual = digest.digest().joinToString("") { "%02x".format(it) }
                 if (!actual.equals(release.sha256, ignoreCase = true)) throw UpdateException("Downloaded file doesn't match its checksum")
-                File(dir, "ekQuickFind-${release.versionCode}.apk").also { part.renameTo(it) }
+                File(dir, "Ekscout-${release.versionCode}.apk").also { part.renameTo(it) }
             } catch (e: Exception) {
                 part.delete()
                 if (e is CancellationException || e is UpdateException) throw e
